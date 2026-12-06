@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-05T12:02:06+00:00`
+Generated at: `2026-12-06T12:00:13+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -83,6 +83,11 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 47645573372 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 47623125596 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 47623113462 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 47517503340 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 47517421057 | Public Results Export | schedule | completed | success | Public Results Export |
 | 47516457809 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 47495514984 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 47495503231 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -108,11 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 46383303569 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
 | 46380753783 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 46380725262 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 46315182472 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
-| 46260015148 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 46259939056 | Public Results Export | schedule | completed | success | Public Results Export |
-| 46259195796 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 46237941474 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 
 ## Raw JSON
 
