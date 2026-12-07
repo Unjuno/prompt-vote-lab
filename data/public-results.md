@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-06T12:00:13+00:00`
+Generated at: `2026-12-07T13:35:16+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -13,8 +13,8 @@ This file is a raw results surface for participants. It does not score prompts o
 | blocked_issue_count | 5 |
 | clear_issue_count | 10 |
 | authorized_canary_issue_count | 1 |
-| pr_count | 365 |
-| open_pr_count | 24 |
+| pr_count | 366 |
+| open_pr_count | 25 |
 | merged_pr_count | 279 |
 | workflow_run_count | 499 |
 | run_record_count | 27 |
@@ -48,6 +48,7 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | # | state | changed | +/- | title |
 | --- | --- | --- | --- | --- |
+| 386 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W49 |
 | 385 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W48 |
 | 384 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W47 |
 | 383 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W46 |
@@ -77,12 +78,20 @@ This file is a raw results surface for participants. It does not score prompts o
 | 359 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W22 |
 | 358 | MERGED | 6 | 109/10 | Add W21 weekly summary page |
 | 357 | MERGED | 4 | 73/11 | Show baseline-only weeks in history |
-| 356 | MERGED | 1 | 41/0 | Record auto vote summary for week-2026-W21 |
 
 ## Recent Workflow Runs
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 47827712019 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 47780731123 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W49 |
+| 47780731006 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W49 |
+| 47780692936 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
+| 47777419181 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 47777383135 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 47708745449 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
+| 47646795868 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 47646707064 | Public Results Export | schedule | completed | success | Public Results Export |
 | 47645573372 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 47623125596 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 47623113462 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -104,15 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 46746125203 | Public Results Export | schedule | completed | success | Public Results Export |
 | 46743085976 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 46686336750 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 46686274645 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 46432085458 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 46431920752 | Public Results Export | schedule | completed | success | Public Results Export |
-| 46428598398 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 46383332944 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W48 |
-| 46383332920 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W48 |
-| 46383303569 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
-| 46380753783 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 46380725262 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
 
 ## Raw JSON
 
