@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-12T18:20:38+00:00`
+Generated at: `2026-12-13T17:52:01+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -83,6 +83,11 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 49140787316 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 49115293858 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 49115278265 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 49009334386 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 49009244353 | Public Results Export | schedule | completed | success | Public Results Export |
 | 49007247679 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 48987359544 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 48987329329 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -108,11 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 47832019857 | Public Results Export | schedule | completed | success | Public Results Export |
 | 47827712019 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 47780731123 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W49 |
-| 47780731006 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W49 |
-| 47780692936 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
-| 47777419181 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 47777383135 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 47708745449 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
 
 ## Raw JSON
 
