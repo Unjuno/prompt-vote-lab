@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-13T17:52:01+00:00`
+Generated at: `2026-12-15T23:14:13+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -13,8 +13,8 @@ This file is a raw results surface for participants. It does not score prompts o
 | blocked_issue_count | 5 |
 | clear_issue_count | 10 |
 | authorized_canary_issue_count | 1 |
-| pr_count | 366 |
-| open_pr_count | 25 |
+| pr_count | 367 |
+| open_pr_count | 26 |
 | merged_pr_count | 279 |
 | workflow_run_count | 499 |
 | run_record_count | 27 |
@@ -48,6 +48,7 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | # | state | changed | +/- | title |
 | --- | --- | --- | --- | --- |
+| 387 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W50 |
 | 386 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W49 |
 | 385 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W48 |
 | 384 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W47 |
@@ -77,12 +78,24 @@ This file is a raw results surface for participants. It does not score prompts o
 | 360 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W23 |
 | 359 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W22 |
 | 358 | MERGED | 6 | 109/10 | Add W21 weekly summary page |
-| 357 | MERGED | 4 | 73/11 | Show baseline-only weeks in history |
 
 ## Recent Workflow Runs
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 49668599109 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 49628144089 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 49628108995 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 49372093773 | Public Results Export | schedule | completed | failure | Public Results Export |
+| 49367043882 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 49308554498 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W50 |
+| 49308554214 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W50 |
+| 49308502153 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
+| 49303668643 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 49303630117 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 49219113453 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
+| 49143147843 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 49143049115 | Public Results Export | schedule | completed | success | Public Results Export |
 | 49140787316 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 49115293858 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 49115278265 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -100,19 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 48610910181 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 48567837899 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 48567797454 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 48354204035 | Public Results Export | schedule | completed | failure | Public Results Export |
-| 48349606474 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 48290203685 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 48290169267 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 48082432349 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 48082226415 | Public Results Export | schedule | completed | success | Public Results Export |
-| 48079442714 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 48044515858 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 48044483868 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 47832204709 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 47832019857 | Public Results Export | schedule | completed | success | Public Results Export |
-| 47827712019 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 47780731123 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W49 |
 
 ## Raw JSON
 
