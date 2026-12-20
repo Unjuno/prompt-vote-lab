@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-19T09:17:55+00:00`
+Generated at: `2026-12-20T09:27:39+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -83,6 +83,11 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 50606395122 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 50583406929 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 50583389818 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 50469876714 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 50469785279 | Public Results Export | schedule | completed | success | Public Results Export |
 | 50468664550 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 50447274271 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 50447255027 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -108,11 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 49628108995 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
 | 49372093773 | Public Results Export | schedule | completed | failure | Public Results Export |
 | 49367043882 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 49308554498 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W50 |
-| 49308554214 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W50 |
-| 49308502153 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
-| 49303668643 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 49303630117 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
 
 ## Raw JSON
 
