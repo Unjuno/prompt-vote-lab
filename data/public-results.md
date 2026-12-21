@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-20T09:27:39+00:00`
+Generated at: `2026-12-21T10:41:46+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -13,8 +13,8 @@ This file is a raw results surface for participants. It does not score prompts o
 | blocked_issue_count | 5 |
 | clear_issue_count | 10 |
 | authorized_canary_issue_count | 1 |
-| pr_count | 367 |
-| open_pr_count | 26 |
+| pr_count | 368 |
+| open_pr_count | 27 |
 | merged_pr_count | 279 |
 | workflow_run_count | 499 |
 | run_record_count | 27 |
@@ -48,6 +48,7 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | # | state | changed | +/- | title |
 | --- | --- | --- | --- | --- |
+| 388 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W51 |
 | 387 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W50 |
 | 386 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W49 |
 | 385 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W48 |
@@ -77,12 +78,20 @@ This file is a raw results surface for participants. It does not score prompts o
 | 361 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W24 |
 | 360 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W23 |
 | 359 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W22 |
-| 358 | MERGED | 6 | 109/10 | Add W21 weekly summary page |
 
 ## Recent Workflow Runs
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 50780117455 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 50738354202 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W51 |
+| 50738353938 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W51 |
+| 50738317788 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
+| 50736765827 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 50736711299 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 50666545356 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
+| 50607575717 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 50607500534 | Public Results Export | schedule | completed | success | Public Results Export |
 | 50606395122 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 50583406929 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 50583389818 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -104,15 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 49819993885 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 49819825955 | Public Results Export | schedule | completed | success | Public Results Export |
 | 49817033039 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 49788731543 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 49788699239 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 49671656222 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 49671512431 | Public Results Export | schedule | completed | success | Public Results Export |
-| 49668599109 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 49628144089 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 49628108995 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 49372093773 | Public Results Export | schedule | completed | failure | Public Results Export |
-| 49367043882 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 
 ## Raw JSON
 
