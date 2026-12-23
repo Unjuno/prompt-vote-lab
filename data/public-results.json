@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:20:00+00:00",
+  "generated_at": "2026-12-23T10:11:12+00:00",
   "issues": [
     {
       "author": "Unjuno",
@@ -15450,6 +15450,76 @@
   "workflow_runs": [
     {
       "conclusion": "success",
+      "created_at": "2026-12-23T09:52:11Z",
+      "database_id": 51302556167,
+      "display_title": "GitHub Pages Smoke Check",
+      "event": "schedule",
+      "head_branch": "main",
+      "head_sha": "4cf98c6062a1a976d78438625abfa82c1afee0b7",
+      "name": "GitHub Pages Smoke Check",
+      "status": "completed",
+      "updated_at": "2026-12-23T09:52:26Z",
+      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/51302556167",
+      "workflow_name": "GitHub Pages Smoke Check"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-23T05:58:50Z",
+      "database_id": 51261213953,
+      "display_title": "pages build and deployment",
+      "event": "dynamic",
+      "head_branch": "main",
+      "head_sha": "4cf98c6062a1a976d78438625abfa82c1afee0b7",
+      "name": "pages build and deployment",
+      "status": "completed",
+      "updated_at": "2026-12-23T05:59:25Z",
+      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/51261213953",
+      "workflow_name": "pages-build-deployment"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-23T05:58:38Z",
+      "database_id": 51261183671,
+      "display_title": "Support Unlock Export",
+      "event": "schedule",
+      "head_branch": "main",
+      "head_sha": "52922aec4b14393830c1e308e609d8f847439c26",
+      "name": "Support Unlock Export",
+      "status": "completed",
+      "updated_at": "2026-12-23T05:58:51Z",
+      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/51261183671",
+      "workflow_name": "Support Unlock Export"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-22T10:20:05Z",
+      "database_id": 51032530622,
+      "display_title": "pages build and deployment",
+      "event": "dynamic",
+      "head_branch": "main",
+      "head_sha": "52922aec4b14393830c1e308e609d8f847439c26",
+      "name": "pages build and deployment",
+      "status": "completed",
+      "updated_at": "2026-12-22T10:20:53Z",
+      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/51032530622",
+      "workflow_name": "pages-build-deployment"
+    },
+    {
+      "conclusion": "success",
+      "created_at": "2026-12-22T10:19:09Z",
+      "database_id": 51032346762,
+      "display_title": "Public Results Export",
+      "event": "schedule",
+      "head_branch": "main",
+      "head_sha": "5b8bd3af8aba5d5bae29eb75ea6ef5549403e2ca",
+      "name": "Public Results Export",
+      "status": "completed",
+      "updated_at": "2026-12-22T10:20:06Z",
+      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/51032346762",
+      "workflow_name": "Public Results Export"
+    },
+    {
+      "conclusion": "success",
       "created_at": "2026-12-22T10:03:48Z",
       "database_id": 51029282863,
       "display_title": "GitHub Pages Smoke Check",
@@ -17577,7 +17647,7 @@
       "workflow_name": "GitHub Pages Smoke Check"
     },
     {
-      "conclusion": "action_required",
+      "conclusion": "failure",
       "created_at": "2026-11-23T07:50:12Z",
       "database_id": 45133985822,
       "display_title": "Record auto vote summary for week-2026-W47",
@@ -17586,12 +17656,12 @@
       "head_sha": "e1162da042380ea71d6f71765bab51d1abcc7a55",
       "name": "Lab PR Scope Check",
       "status": "completed",
-      "updated_at": "2026-11-23T07:50:12Z",
+      "updated_at": "2026-12-23T07:51:45Z",
       "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/45133985822",
       "workflow_name": "Lab PR Scope Check"
     },
     {
-      "conclusion": "action_required",
+      "conclusion": "failure",
       "created_at": "2026-11-23T07:50:12Z",
       "database_id": 45133985749,
       "display_title": "Record auto vote summary for week-2026-W47",
@@ -17600,7 +17670,7 @@
       "head_sha": "e1162da042380ea71d6f71765bab51d1abcc7a55",
       "name": "Script Check",
       "status": "completed",
-      "updated_at": "2026-11-23T07:50:12Z",
+      "updated_at": "2026-12-23T07:51:45Z",
       "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/45133985749",
       "workflow_name": "Script Check"
     },
@@ -22363,76 +22433,6 @@
       "updated_at": "2026-09-22T04:54:57Z",
       "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35688671794",
       "workflow_name": "Support Unlock Export"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-09-21T09:00:51Z",
-      "database_id": 35580916777,
-      "display_title": "pages build and deployment",
-      "event": "dynamic",
-      "head_branch": "main",
-      "head_sha": "dfd18f7e584b31d23c7f8b609dd68a1572e21e6a",
-      "name": "pages build and deployment",
-      "status": "completed",
-      "updated_at": "2026-09-21T09:01:16Z",
-      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35580916777",
-      "workflow_name": "pages-build-deployment"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-09-21T08:59:58Z",
-      "database_id": 35580826378,
-      "display_title": "Public Results Export",
-      "event": "schedule",
-      "head_branch": "main",
-      "head_sha": "048f0c504957e895cd5895166d3b21b79a97a1ff",
-      "name": "Public Results Export",
-      "status": "completed",
-      "updated_at": "2026-09-21T09:00:53Z",
-      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35580826378",
-      "workflow_name": "Public Results Export"
-    },
-    {
-      "conclusion": "success",
-      "created_at": "2026-09-21T08:51:41Z",
-      "database_id": 35580104899,
-      "display_title": "GitHub Pages Smoke Check",
-      "event": "schedule",
-      "head_branch": "main",
-      "head_sha": "048f0c504957e895cd5895166d3b21b79a97a1ff",
-      "name": "GitHub Pages Smoke Check",
-      "status": "completed",
-      "updated_at": "2026-09-21T08:51:48Z",
-      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35580104899",
-      "workflow_name": "GitHub Pages Smoke Check"
-    },
-    {
-      "conclusion": "failure",
-      "created_at": "2026-09-21T05:06:35Z",
-      "database_id": 35563355504,
-      "display_title": "Record auto vote summary for week-2026-W38",
-      "event": "pull_request",
-      "head_branch": "weekly-auto-summary-week-2026-W38-26",
-      "head_sha": "8f3ccb8e6083d2bb9b48224c21d7c8d2502beb58",
-      "name": "Script Check",
-      "status": "completed",
-      "updated_at": "2026-10-21T05:06:41Z",
-      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35563355504",
-      "workflow_name": "Script Check"
-    },
-    {
-      "conclusion": "failure",
-      "created_at": "2026-09-21T05:06:35Z",
-      "database_id": 35563355496,
-      "display_title": "Record auto vote summary for week-2026-W38",
-      "event": "pull_request",
-      "head_branch": "weekly-auto-summary-week-2026-W38-26",
-      "head_sha": "8f3ccb8e6083d2bb9b48224c21d7c8d2502beb58",
-      "name": "Lab PR Scope Check",
-      "status": "completed",
-      "updated_at": "2026-10-21T05:06:41Z",
-      "url": "https://github.com/Unjuno/prompt-vote-lab/actions/runs/35563355496",
-      "workflow_name": "Lab PR Scope Check"
     }
   ]
 }
