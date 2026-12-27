@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-26T10:06:59+00:00`
+Generated at: `2026-12-27T10:22:51+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -83,6 +83,11 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 52092743442 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 52064344742 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52064321335 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 51932396841 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 51932303792 | Public Results Export | schedule | completed | success | Public Results Export |
 | 51930488554 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 51905405488 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 51905382084 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -108,11 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 50992830485 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
 | 50782742482 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 50782595780 | Public Results Export | schedule | completed | success | Public Results Export |
-| 50780117455 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 50738354202 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W51 |
-| 50738353938 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W51 |
-| 50738317788 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
-| 50736765827 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 
 ## Raw JSON
 
