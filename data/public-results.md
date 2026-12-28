@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-27T10:22:51+00:00`
+Generated at: `2026-12-28T11:38:58+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -13,8 +13,8 @@ This file is a raw results surface for participants. It does not score prompts o
 | blocked_issue_count | 5 |
 | clear_issue_count | 10 |
 | authorized_canary_issue_count | 1 |
-| pr_count | 368 |
-| open_pr_count | 27 |
+| pr_count | 369 |
+| open_pr_count | 28 |
 | merged_pr_count | 279 |
 | workflow_run_count | 499 |
 | run_record_count | 27 |
@@ -48,6 +48,7 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | # | state | changed | +/- | title |
 | --- | --- | --- | --- | --- |
+| 389 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W52 |
 | 388 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W51 |
 | 387 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W50 |
 | 386 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W49 |
@@ -77,12 +78,20 @@ This file is a raw results surface for participants. It does not score prompts o
 | 362 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W25 |
 | 361 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W24 |
 | 360 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W23 |
-| 359 | OPEN | 1 | 41/0 | Record auto vote summary for week-2026-W22 |
 
 ## Recent Workflow Runs
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 52283602217 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 52243047197 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W52 |
+| 52243047183 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W52 |
+| 52243005350 | Weekly Auto Run | schedule | completed | success | Weekly Auto Run |
+| 52239661330 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52239632612 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 52159127511 | Weekly Vote Snapshot | schedule | completed | success | Weekly Vote Snapshot |
+| 52094344281 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52094249044 | Public Results Export | schedule | completed | success | Public Results Export |
 | 52092743442 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 52064344742 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 52064321335 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
@@ -104,15 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 51306238012 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
 | 51306044368 | Public Results Export | schedule | completed | success | Public Results Export |
 | 51302556167 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 51261213953 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51261183671 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 51032530622 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51032346762 | Public Results Export | schedule | completed | success | Public Results Export |
-| 51029282863 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 50992870329 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 50992830485 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 50782742482 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 50782595780 | Public Results Export | schedule | completed | success | Public Results Export |
 
 ## Raw JSON
 
