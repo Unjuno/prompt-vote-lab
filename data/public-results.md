@@ -1,6 +1,6 @@
 # Prompt Vote Lab public results export
 
-Generated at: `2026-12-28T11:38:58+00:00`
+Generated at: `2026-12-30T10:50:15+00:00`
 
 This file is a raw results surface for participants. It does not score prompts or recommend improvements.
 
@@ -83,6 +83,15 @@ This file is a raw results surface for participants. It does not score prompts o
 
 | id | workflow | event | status | conclusion | title |
 | --- | --- | --- | --- | --- | --- |
+| 52732499390 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 52694156805 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52694130313 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 52507099829 | Public Results Export | schedule | completed | failure | Public Results Export |
+| 52504600809 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
+| 52469547817 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52469518287 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
+| 52287161728 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
+| 52287022252 | Public Results Export | schedule | completed | success | Public Results Export |
 | 52283602217 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 52243047197 | Script Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W52 |
 | 52243047183 | Lab PR Scope Check | pull_request | completed | action_required | Record auto vote summary for week-2026-W52 |
@@ -104,15 +113,6 @@ This file is a raw results surface for participants. It does not score prompts o
 | 51771902765 | Public Results Export | schedule | completed | success | Public Results Export |
 | 51769734257 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 | 51735751816 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51735726104 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 51565700008 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51565550890 | Public Results Export | schedule | completed | success | Public Results Export |
-| 51563066081 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
-| 51522701752 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51522668723 | Support Unlock Export | schedule | completed | success | Support Unlock Export |
-| 51306238012 | pages-build-deployment | dynamic | completed | success | pages build and deployment |
-| 51306044368 | Public Results Export | schedule | completed | success | Public Results Export |
-| 51302556167 | GitHub Pages Smoke Check | schedule | completed | success | GitHub Pages Smoke Check |
 
 ## Raw JSON
 
